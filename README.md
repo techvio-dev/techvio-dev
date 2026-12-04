@@ -14,8 +14,8 @@
 - 🔬 Actively researching in *Agentic systems security*
 - 🧠 Working on relevant projects to *RL*, *NLP*, and agent evaluation.
 - 🌐 Data & dev at **[AtlasIA](https://huggingface.co/atlasia)**, building AI for Moroccan Darija.
-- 🇲🇦 Team leader for Morocco at IOAI 2026, problemsetter and head of scientific committee for the national olympiads.
-- 🛡️ Pentesting hobbyist.
+- 🇲🇦 Team leader for Morocco at IOAI 2026.
+- 🛡️ Cybersec hobbyist.
 - ⚙️ ex-Freelancer building QEMU/virtualization solutions.
 - 🦉 Super motivated night owl.
 - ☕ Caffeine lover.
